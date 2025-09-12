@@ -38,7 +38,7 @@ subjects=[]
 actions=[]
 places_or_things=[]
 
-num_subject=int(input("How many subjects do you want to enter? "))
+num_subject=int(input("How many subjects do you want to enter? .."))
 num_action=int(input("How many action do you want to enter? "))
 num_places_or_thing=int(input("How many place or things do you want to enter"))
 
